@@ -6,6 +6,8 @@
 
 **[Начать с первой недели](weeks/week-01.md)** · **[Найти задачу по номеру](TASKS.md)** · **[Скачать все материалы](https://github.com/NeTotDEDD/FIZOS_Kvanty/archive/refs/heads/main.zip)**
 
+**[Конспекты семинаров М. Ф. Колдунова (PDF)](seminars/quantum-seminars.pdf)** · [Исходник LaTeX](seminars/quantum-seminars.tex)
+
 ## Выберите неделю
 
 | Неделя | Тема | Перейти |

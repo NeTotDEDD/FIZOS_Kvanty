@@ -6,7 +6,11 @@
 
 **[Начать с первой недели](weeks/week-01.md)** · **[Найти задачу по номеру](TASKS.md)** · **[Скачать все материалы](https://github.com/NeTotDEDD/FIZOS_Kvanty/archive/refs/heads/main.zip)**
 
-**[Конспекты семинаров М. Ф. Колдунова (PDF)](seminars/quantum-seminars.pdf)** · [Исходник LaTeX](seminars/quantum-seminars.tex)
+## Конспекты семинаров М. Ф. Колдунова
+
+Учебная книга по записям семинаров для самостоятельного изучения курса. В ней 13 занятий и 43 задачи с решениями. Разобраны фотоэффект, законы излучения, обменное взаимодействие и остальные темы курса, включая семинар 14 «Фундаментальные взаимодействия и частицы».
+
+**[Скачать PDF методички](https://raw.githubusercontent.com/NeTotDEDD/FIZOS_Kvanty/main/seminars/quantum-seminars.pdf)** · [Скачать исходник LaTeX](https://raw.githubusercontent.com/NeTotDEDD/FIZOS_Kvanty/main/seminars/quantum-seminars.tex)
 
 ## Выберите неделю
 
